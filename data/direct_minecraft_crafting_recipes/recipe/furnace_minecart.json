@@ -9,7 +9,7 @@
 		"III"
 	],
 	"key": {
-		"F": {"item": "minecraft:furnace"},
-		"I": {"item": "minecraft:iron_ingot"}
+		"F": "minecraft:furnace",
+		"I": "minecraft:iron_ingot"
 	}
 }
