@@ -1,0 +1,15 @@
+{
+	"result": {
+		"id": "minecraft:hopper_minecart",
+		"count": 1
+	},
+	"type": "crafting_shaped",
+	"pattern": [
+		"IHI",
+		"III"
+	],
+	"key": {
+		"H": {"item": "minecraft:hopper"},
+		"I": {"item": "minecraft:iron_ingot"}
+	}
+}
